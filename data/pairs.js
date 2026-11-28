@@ -31,7 +31,7 @@ window.PAIRS = [
   // 서도진: A급 센티넬, Nova, "저는 그저 당신을 지킬 뿐입니다. 무너지지 않게." / 김현율: S급 센티넬, Pulse, "또 그렇게 숨 죽이면... 장난치고 싶어지잖아요."
   { id: 'dojin-hyunyul', title: '도진현율', tagline: '창백한 푸른 점', chars: ['서도진', '김현율'], codes: ['NOVA', '노바', 'PULSE', '펄스'], color: '#8fb3d9', cover: 'assets/pairs/dojin-hyunyul/cover.webp', coverPos: '35% 40%', site: 'pairs/dojin-hyunyul/index.html' },
   // 민도하: A급 센티넬, Flow, (대사 아직 없음) / 주한성: S급 센티넬, Imperial, "내 폭격부대보다 우아한 곳은 없지. 안 그래?"
-  { id: 'doha-hanseong', title: '도하한성', tagline: '수평선의 날개', chars: ['민도하', '주한성'], codes: ['FLOW', '플로우', 'IMPERIAL', '임페리얼'], color: '#4a78a8' },
+  { id: 'doha-hanseong', title: '도하한성', tagline: '수평선의 날개', chars: ['민도하', '주한성'], codes: ['FLOW', '플로우', 'IMPERIAL', '임페리얼'], color: '#4a78a8', cover: 'assets/pairs/doha-hanseong/cover.webp', coverPos: '70% 50%' },
   // 유태오: A급 가이드, Luca, "실컷 놀다 와, 버니. 네 뒤는 내가 맡을 테니까." / 연반희: S급 센티넬, Burst, "흐흥, 그건 제 잔상입니다만."
   { id: 'taeo-banhee', title: '태오반희', tagline: '영영 돌아오지 않을\n어제의 꿈에게', chars: ['유태오', '연반희'], codes: ['LUCA', '루카', 'BURST', '버스트'], color: '#8a6fb0', cover: 'assets/pairs/taeo-banhee/cover.webp', coverPos: '75% 40%', site: 'pairs/taeo-banhee/index.html' },
 

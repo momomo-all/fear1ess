@@ -756,6 +756,12 @@ const ART = {
     solo: { '윤 휘': 'assets/pairs/hwi-hyunwoo/solo-hwi.webp', '진현우': 'assets/pairs/hwi-hyunwoo/solo-hyunwoo.webp' },
     av: { '윤 휘': 'assets/pairs/hwi-hyunwoo/hwi-avatar.webp', '진현우': 'assets/pairs/hwi-hyunwoo/hyunwoo-avatar.webp' },
   },
+  'doha-hanseong': {
+    who: ['민도하', '주한성', '주한성', '민도하'],
+    pair: 'assets/pairs/doha-hanseong/playlist.webp',
+    solo: { '민도하': 'assets/pairs/doha-hanseong/solo-doha.webp', '주한성': 'assets/pairs/doha-hanseong/solo-hanseong.webp' },
+    av: { '민도하': 'assets/pairs/doha-hanseong/doha-avatar.webp', '주한성': 'assets/pairs/doha-hanseong/hanseong-avatar.webp' },
+  },
 };
 const whoOf = (p, k) => { const a = ART[p.id]; if (!a || k == null) return null; const w = a.who[k]; return w && w !== 'pair' ? w : 'pair'; };
 const trackImg = (p, k) => { const a = ART[p.id], w = whoOf(p, k); if (!w) return plImg(p); const src = w === 'pair' ? a.pair : a.solo[w]; return src ? `url("${src}") 50% 50% / cover, ${p.color}` : plImg(p); };
