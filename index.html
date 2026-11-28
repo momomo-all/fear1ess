@@ -1135,8 +1135,18 @@ function renderLyr(t, lines, msg) {
     : `<li class="none">${esc(msg || '가사가 아직 없어요')}</li>`;
   $('#lyrB').scrollTop = 0;
 }
+// 끌어서 옮기거나 크기를 바꾼 가사창(translate가 있음)은 곡이 바뀌어도 화면 그 자리에 그대로 둬요
+// (테마곡 ↔ 유튜브 곡으로 넘어갈 때 'beside' 자리 이동만큼 translate를 되돌려서, 옮긴 위치에서 또 밀려나지 않게)
 function showLyrWin(side) {
-  const w = $('#lyr'); w.classList.toggle('beside', side); w.classList.remove('static');
+  const w = $('#lyr'), moved = !!w.style.translate;
+  let before;
+  if (moved) { const h = w.hidden; w.hidden = false; before = w.getBoundingClientRect(); w.hidden = h; }
+  w.classList.toggle('beside', side); w.classList.remove('static');
+  if (moved) {
+    w.hidden = false;
+    const after = w.getBoundingClientRect(), [x, y] = w.style.translate.split(' ').map(parseFloat);
+    w.style.translate = `${(x || 0) + before.left - after.left}px ${(y || 0) + before.top - after.top}px`;
+  }
   w.hidden = true; void w.offsetWidth; w.hidden = false;
 }
 function playMp3(p, k, t) {
