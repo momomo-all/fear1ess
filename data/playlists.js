@@ -28,6 +28,7 @@ window.PLAYLISTS = {
       { title: 'i think of you the most', artist: 'yung kai', url: 'https://youtu.be/RAvFybdrPpo', lrcId: 38199818, line: '내가 떠올리는 건 너와 저 하늘' },
       { title: 'Fantasy', artist: 'khai dreams', url: 'https://youtu.be/vysjRahYFz0', lrcId: 2158310, line: '넌 언제나 내게 환상 같았다는 거 알고 있었어?' },
       { title: 'blue', artist: 'yung kai', url: 'https://youtu.be/98zHKN-xSHk', lrcId: 30984601, line: '그러니까 너와 함께 날게 해 줘' },
+      { title: 'Ethereal', artist: 'Txmy', url: 'https://youtu.be/6_LsCe4jUF8' },
     ],
   },
   'sehyun-yunwoo': {
@@ -131,7 +132,7 @@ window.PLAYLISTS = {
       { title: '飛行船', artist: '優里', url: 'https://youtu.be/8EF-3BDP6bE', lrcId: 16173399, line: '떠안은 전부를 내던지더라도 저 넓은 푸름에' },
       { title: 'ブルー', artist: 'indrop (feat. vallyutaite)', url: 'https://youtu.be/ZnwbiJR_488', line: '이렇게나 아름다운 하늘인데 나만이 이곳에 홀로' },
       { title: 'パレード', artist: 'ヨルシカ', url: 'https://youtu.be/RoBOoFgdlvU', lrcId: 9098176, lrcShift: -2.3, lrcSkip: [23], lrcAt: { 22: 258 }, line: '아주 잠깐만이어도 좋아 혼자만의 퍼레이드를' },
-      { title: 'Kids Return', artist: 'Joe Hisaishi', url: 'https://youtu.be/z6nqfnZDcrQ' },
+      { title: 'call', artist: 'yutaka hirasaka', url: 'https://youtu.be/FVYx41c5yWY' },
     ],
   },
   'jaeo-yeonwoo': {
