@@ -86,6 +86,11 @@ window.PLAYLISTS = {
       { title: 'Young and Beautiful', artist: 'Lana Del Rey', url: 'https://youtu.be/Te11UaHOHMQ', lrcId: 7774503 },
     ],
   },
+  'yophiel-burning': {
+    tracks: [
+      { title: 'Sand Drawing', artist: 'Judah Earl', url: 'https://youtu.be/CqMWEjXGJg0' },
+    ],
+  },
   'juho-jaehyung': {
     tracks: [
       { title: 'Closer (ft. Halsey)', artist: 'The Chainsmokers', url: 'https://youtu.be/cjiRUCcTWYE', line: '우린 영원히 그때 그대로일 거야' },
@@ -95,6 +100,7 @@ window.PLAYLISTS = {
   'uyeon-suho': {
     tracks: [
       { title: 'DAISIES', artist: 'Justin Bieber', url: 'https://youtu.be/msGuqelopMA', lrcId: 30348638, line: '왜냐하면 내 머릿속이 온통 너로 가득하니까' },
+      { title: 'Cellar', artist: 'Sea Lemon', url: 'https://youtu.be/CuB3MYyToDA', lrcId: 22109942 },
     ],
   },
   'anhwa-yujun': {

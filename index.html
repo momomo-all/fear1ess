@@ -762,6 +762,12 @@ const ART = {
     solo: { '민도하': 'assets/pairs/doha-hanseong/solo-doha.webp', '주한성': 'assets/pairs/doha-hanseong/solo-hanseong.webp' },
     av: { '민도하': 'assets/pairs/doha-hanseong/doha-avatar.webp', '주한성': 'assets/pairs/doha-hanseong/hanseong-avatar.webp' },
   },
+  'yophiel-burning': {
+    who: ['요피엘'],
+    pair: 'assets/pairs/yophiel-burning/playlist.webp',
+    solo: { '요피엘': 'assets/pairs/yophiel-burning/solo-yophiel.webp', '버닝': 'assets/pairs/yophiel-burning/solo-burning.webp' },
+    av: { '요피엘': 'assets/pairs/yophiel-burning/yophiel-avatar.webp', '버닝': 'assets/pairs/yophiel-burning/burning-avatar.webp' },
+  },
 };
 const whoOf = (p, k) => { const a = ART[p.id]; if (!a || k == null) return null; const w = a.who[k]; return w && w !== 'pair' ? w : 'pair'; };
 const trackImg = (p, k) => { const a = ART[p.id], w = whoOf(p, k); if (!w) return plImg(p); const src = w === 'pair' ? a.pair : a.solo[w]; return src ? `url("${src}") 50% 50% / cover, ${p.color}` : plImg(p); };

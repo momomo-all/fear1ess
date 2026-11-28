@@ -993,4 +993,17 @@ window.LYRICS_KO = {
     ["Go on, ring my bell (ring my bell)", '어서, 초인종을 눌러줘 (눌러줘)'],
     ["Yeah, I'm just sat here waiting for you to call", '난 그냥 여기 앉아서 네가 와주기만 기다리고 있어'],
   ],
+  // Cellar — Sea Lemon (우연수호) · 뺙이 번역 그대로 · lrclib 가사는 lrcId 22109942
+  'CuB3MYyToDA': [
+    ["Do you want to be alone?", '너 혼자 있고 싶니?'],
+    ["See something that feels so wrong", '뭔가 몹시 잘못된 것 같은 걸 봐.'],
+    ["So, I say (ooh)", '그래서 나는 말해.'],
+    ['"The cellars where I belong"', '"내가 있어야 할 곳은 지하실이야."'],
+    ["Yesterday (ooh-ooh)", '어제,'],
+    ["You said that you think I'm off", '네가 내가 좀 이상한 것 같다고 했지.'],
+    ["Would you want to own a home", '너라면 집을 소유하고 싶겠니?'],
+    ["With a history of killers known?", '살인자들이 살았던 것으로 알려진 집을?'],
+    ["Yesterday, things that make me afraid, ooh-oh", '어제, 나를 두렵게 만드는 것들.'],
+    ["So, I say, sometimes I imitate, ooh-oh", '그래서 나는 말해, 가끔 나는 흉내를 낸다고.'],
+  ],
 };
