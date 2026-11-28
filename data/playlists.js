@@ -109,7 +109,7 @@ window.PLAYLISTS = {
       { title: '美しい鰭', artist: 'Spitz', url: 'https://youtu.be/n2m9ebS3tEo', lrcId: 16571773, line: '흐르는 대로 흘러가진다면\n저항해 볼까 아름다운 지느러미로' },
       { title: '絶縁', artist: 'Trooper Salute', url: 'https://youtu.be/uFbiNCSR5V4', line: '숨이 끊어지자 피복을 몸에 걸치고\n은빛 꿈을 꾸었어 절연이야' },
       { title: '魚の街、果ての夢', artist: '夢水ないた', url: 'https://youtu.be/A8W7pJV9NrE' },
-      { title: 'call on me', artist: 'Josef Salvat', url: 'https://youtu.be/VXMiWzZNv_Y', lrcId: 6114660 },
+      { title: 'call on me', artist: 'Josef Salvat', url: 'https://youtu.be/VXMiWzZNv_Y', lrcId: 6114660, line: '그래 길을 잃었어 그러니까 네가 내게 와줘' },
     ],
   },
   'taeo-banhee': {
