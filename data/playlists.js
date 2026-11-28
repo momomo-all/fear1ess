@@ -105,7 +105,7 @@ window.PLAYLISTS = {
   },
   'anhwa-yujun': {
     tracks: [
-      { title: '今日の日はさようなら', artist: 'Megumi Hayashibara', url: 'https://youtu.be/COw1pRQrTOo', lrcId: 8379571, line: '오늘은 이제 안녕' },
+      { title: '今日の日はさようなら', artist: 'Megumi Hayashibara', url: 'https://youtu.be/COw1pRQrTOo', lrcId: 24454968, line: '오늘은 이제 안녕' },
       { title: '추억 속의 그대', artist: 'dossi', url: 'https://youtu.be/o3IZhn2O_aM', line: '그대가 다시 올 순 없어도 지나간 추억만은 영원히' },
     ],
   },
@@ -131,6 +131,7 @@ window.PLAYLISTS = {
       { title: '飛行船', artist: '優里', url: 'https://youtu.be/8EF-3BDP6bE', lrcId: 16173399, line: '떠안은 전부를 내던지더라도 저 넓은 푸름에' },
       { title: 'ブルー', artist: 'indrop (feat. vallyutaite)', url: 'https://youtu.be/ZnwbiJR_488', line: '이렇게나 아름다운 하늘인데 나만이 이곳에 홀로' },
       { title: 'パレード', artist: 'ヨルシカ', url: 'https://youtu.be/RoBOoFgdlvU', lrcId: 9098176, lrcShift: -2.3, lrcSkip: [23], lrcAt: { 22: 258 }, line: '아주 잠깐만이어도 좋아 혼자만의 퍼레이드를' },
+      { title: 'Kids Return', artist: 'Joe Hisaishi', url: 'https://youtu.be/z6nqfnZDcrQ' },
     ],
   },
   'jaeo-yeonwoo': {

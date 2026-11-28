@@ -47,6 +47,16 @@ window.PAIRS = [
   { id: 'anhwa-yujun', title: '안화유준', tagline: '바다의 노래를 들으러 가자', chars: ['피안화', '한유준'], codes: ['CRUSH', '크러쉬', '안화'], color: '#a3b8c8' },
   // 백찬양(내 캐릭터): S급 센티넬, Divine / 하시온: S급 센티넬, Bang
   { id: 'chanyang-sion', title: '찬양시온', tagline: '처음과 같이\n이제와 항상 영원히', chars: ['백찬양', '하시온'], codes: ['DIVINE', '디바인', 'BANG', '뱅'], color: '#c9a45c', cover: 'assets/pairs/chanyang-sion/cover.webp', coverPos: '55% 50%' },
+  // 이지원(내 캐릭터, 디온 — 디오니소스에서) x 차주연(헤라) · 페어 소개 아직 없음
+  { id: 'jiwon-juyeon', title: '지원주연', chars: ['이지원', '차주연'], codes: ['DION', '디온', 'HERA', '헤라'], color: '#8a6bbf' },
+  // 서지한(내 캐릭터, 로직) x 레버넌트(본명 말소)
+  { id: 'logic-revenant', title: '로직레버', tagline: 'SYSTEM ERR♡R!', chars: ['서지한', '레버넌트'], codes: ['LOGIC', '로직', 'REVENANT', '레버넌트', '레버'], color: '#ff4f9a' },
+  // 하유성(내 캐릭터, 아르테 — 아르테미스에서) x 한재준(제스테)
+  { id: 'yuseong-jaejun', title: '유성재준', tagline: '내 생애를 걸고 너를', chars: ['하유성', '한재준'], codes: ['ARTE', '아르테', 'JESTE', '제스테'], color: '#e0b24a' },
+  // 정(내 캐릭터, 마키나 — 데우스 엑스 마키나에서) x 노 솔(클로르, 영어 표기 미정)
+  { id: 'jeong-sol', title: '정솔', tagline: '문장 속 雪原', chars: ['정', '노 솔'], codes: ['MACHINA', '마키나', '클로르'], color: '#9fc4d8', cover: 'assets/pairs/jeong-sol/cover.webp', coverPos: '75% 50%' },
+  // 위백(내 캐릭터, 제퍼 Zephyr) x 연서준(던)
+  { id: 'zephyr-dawn', title: '제퍼던', tagline: '梨花에 月白하고', chars: ['위백', '연서준'], codes: ['ZEPHYR', '제퍼', 'DAWN', '던'], color: '#c8cfe0' },
 ];
 
 // ↓ Something else: 바이닐 대신 책장에 꽂히는 책들이에요 (group: 'else')
