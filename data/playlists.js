@@ -28,7 +28,7 @@ window.PLAYLISTS = {
       { title: 'i think of you the most', artist: 'yung kai', url: 'https://youtu.be/RAvFybdrPpo', lrcId: 38199818, line: '내가 떠올리는 건 너와 저 하늘' },
       { title: 'Fantasy', artist: 'khai dreams', url: 'https://youtu.be/vysjRahYFz0', lrcId: 2158310, line: '넌 언제나 내게 환상 같았다는 거 알고 있었어?' },
       { title: 'blue', artist: 'yung kai', url: 'https://youtu.be/98zHKN-xSHk', lrcId: 30984601, line: '그러니까 너와 함께 날게 해 줘' },
-      { title: 'Ethereal', artist: 'Txmy', url: 'https://youtu.be/6_LsCe4jUF8' },
+      { title: 'arne', artist: 'haruka nakamura', url: 'https://youtu.be/Ty2rLMnUF9A', lrcId: 14591289 },
     ],
   },
   'sehyun-yunwoo': {
@@ -85,6 +85,7 @@ window.PLAYLISTS = {
   'raphael-serena': {
     tracks: [
       { title: 'Young and Beautiful', artist: 'Lana Del Rey', url: 'https://youtu.be/Te11UaHOHMQ', lrcId: 7774503 },
+      { title: 'Ethereal', artist: 'Txmy', url: 'https://youtu.be/6_LsCe4jUF8' },
     ],
   },
   'yophiel-burning': {
