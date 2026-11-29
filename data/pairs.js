@@ -57,6 +57,22 @@ window.PAIRS = [
   { id: 'jeong-sol', title: '정솔', tagline: '문장 속 雪原', chars: ['정', '노 솔'], codes: ['MACHINA', '마키나', '클로르'], color: '#9fc4d8', cover: 'assets/pairs/jeong-sol/cover.webp', coverPos: '75% 50%' },
   // 위백(내 캐릭터, 제퍼 Zephyr) x 연서준(던)
   { id: 'zephyr-dawn', title: '제퍼던', tagline: '梨花에 月白하고', chars: ['위백', '연서준'], codes: ['ZEPHYR', '제퍼', 'DAWN', '던'], color: '#c8cfe0' },
+  // 이온도(내 캐릭터, 템퍼) x 진휘겸(메이트)
+  { id: 'ondo-hwigyeom', title: '온도휘겸', tagline: '녹는점의 온도', chars: ['이온도', '진휘겸'], codes: ['TEMPER', '템퍼', 'MATE', '메이트'], color: '#e08a4f' },
+  // 류태헌(내 캐릭터, 플레임) x 하윤백(바이퍼)
+  { id: 'taeheon-yunbaek', title: '태헌윤백', tagline: '열외의 구름', chars: ['류태헌', '하윤백'], codes: ['FLAME', '플레임', 'VIPER', '바이퍼'], color: '#c0563f' },
+  // 진서호(내 캐릭터, 포츈) x 성진우(플릭)
+  { id: 'seoho-jinwoo', title: '서호진우', tagline: '행운의 네잎클로버!', chars: ['진서호', '성진우'], codes: ['FORTUNE', '포츈', 'FLICK', '플릭'], color: '#5fae6b' },
+  // 팝(내 캐릭터) x 넥스 — 둘 다 본명 없음
+  { id: 'pop-nex', title: '팝넥스', tagline: 'Pop One?', chars: ['팝', '넥스'], codes: ['POP', '팝', '넥스'], color: '#f2c94c' },
+  // 이제야(내 캐릭터, 온) x 이설화(부기) · 페어 소개 미정
+  { id: 'jeya-seolhwa', title: '제야설화', chars: ['이제야', '이설화'], codes: ['온', '부기'], color: '#b9d3ea' },
+  // 우리엘(내 캐릭터, 이름 = 코드네임) x 백의현(콕스)
+  { id: 'uriel-cox', title: '우리엘콕스', tagline: '작전명: 9191', chars: ['우리엘', '백의현'], codes: ['URIEL', '우리엘', '콕스'], color: '#6b7a4a' },
+  // 공란(내 캐릭터, 空) x 강태환(K — 단말기 공문을 보내는 그 K) · 페어 소개 미정
+  { id: 'gongran-taehwan', title: '공환', chars: ['공란', '강태환'], codes: ['空', 'K'], color: '#4b5563' },
+  // 윤유랑(내 캐릭터, 마레) x 한바울(레기온) · 페어 소개 미정
+  { id: 'yurang-baul', title: '유랑바울', chars: ['윤유랑', '한바울'], codes: ['마레', 'LEGION', '레기온'], color: '#3f7f8c' },
 ];
 
 // ↓ Something else: 바이닐 대신 책장에 꽂히는 책들이에요 (group: 'else')
