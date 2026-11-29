@@ -702,12 +702,12 @@ body.resizing .lyr, body.resizing .lyr-body { transition: none; }
 <div class="msgn" id="msgN" role="status"><span class="av" id="msgAv"></span><span><span class="hd"><span>메시지</span><span>지금</span></span><b id="msgFrom"></b><p id="msgTx"></p></span></div>
 <div class="banner" id="banner" role="status"><span class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17.5V6.5l10-2.2v11"/><circle cx="6.8" cy="17.5" r="2.4"/><circle cx="16.8" cy="15.3" r="2.4"/></svg></span><span class="tx"><b id="bnT">뺙이</b><span id="bnM"></span></span></div>
 
-<script src="data/pairs.js?v=202611290656"></script>
-<script src="data/playlists.js?v=202611290656"></script>
-<script src="data/memos.js?v=202611290656"></script>
-<script src="data/news.js?v=202611290656"></script>
-<script src="data/lyrics.js?v=202611290656"></script>
-<script src="data/lyrics-ko.js?v=202611290656"></script>
+<script src="data/pairs.js?v=202611292247"></script>
+<script src="data/playlists.js?v=202611292247"></script>
+<script src="data/memos.js?v=202611292247"></script>
+<script src="data/news.js?v=202611292247"></script>
+<script src="data/lyrics.js?v=202611292247"></script>
+<script src="data/lyrics-ko.js?v=202611292247"></script>
 <script>
 const ALL = (window.PAIRS || []);
 const FL = ALL.filter(p => !p.group || p.group === 'fearless');
@@ -772,11 +772,27 @@ const ART = {
 const whoOf = (p, k) => { const a = ART[p.id]; if (!a || k == null) return null; const w = a.who[k]; return w && w !== 'pair' ? w : 'pair'; };
 const trackImg = (p, k) => { const a = ART[p.id], w = whoOf(p, k); if (!w) return plImg(p); const src = w === 'pair' ? a.pair : a.solo[w]; return src ? `url("${src}") 50% 50% / cover, ${p.color}` : plImg(p); };
 const avs = (p, k) => { const a = ART[p.id], w = whoOf(p, k); if (!w) return ''; const list = w === 'pair' ? p.chars : [w]; return `<span class="avs">${list.map(c => `<i style='background-image:url("${a.av[c]}")'></i>`).join('')}</span>`; };
+// 곡별 그림 미리 받아 두기: 한 번 받은 그림은 기억해 둬요 (src → 다 받아지면 끝나는 Promise)
+const ART_IMG = {};
+function loadArt(src) {
+  if (!ART_IMG[src]) ART_IMG[src] = new Promise(res => {
+    const im = new Image(); im.onload = im.onerror = () => (im.decode ? im.decode().catch(() => {}) : Promise.resolve()).then(res); im.src = src;
+  });
+  return ART_IMG[src];
+}
+// 페어 앨범을 열면 그 페어의 솔로 · 페어 그림을 전부 미리 받아 둬요
+function preloadArt(p) { const a = ART[p.id]; if (a) [a.pair, ...Object.values(a.solo || {})].filter(Boolean).forEach(loadArt); }
 function fade(el, bg) {
   if (!el || el.dataset.bg === bg) return; el.dataset.bg = bg;
-  const L = document.createElement('i'); L.className = 'xf'; L.style.background = bg; el.appendChild(L);
-  requestAnimationFrame(() => requestAnimationFrame(() => L.classList.add('in')));
-  setTimeout(() => { el.style.background = bg; L.remove(); }, 650);
+  // 그림이 다 받아진 다음에 바꿔요 (안 그러면 색만 먼저 깔리고 그림이 늦게 툭 떠요). 1.5초가 넘으면 그냥 바꿔요
+  const m = bg.match(/url\("([^"]+)"\)/);
+  const ready = m ? Promise.race([loadArt(m[1]), new Promise(r => setTimeout(r, 1500))]) : Promise.resolve();
+  ready.then(() => {
+    if (el.dataset.bg !== bg) return;   // 그사이 다른 곡을 눌렀으면 버려요
+    const L = document.createElement('i'); L.className = 'xf'; L.style.background = bg; el.appendChild(L);
+    requestAnimationFrame(() => requestAnimationFrame(() => L.classList.add('in')));
+    setTimeout(() => { el.style.background = bg; L.remove(); }, 650);
+  });
 }
 function showWho(p, k) {
   const bg = k == null ? plImg(p) : trackImg(p, k);
@@ -1051,6 +1067,7 @@ function album(i) {
   }, { passive: false });
   $('#view').scrollTop = 0;
   if (!playing) now(p);
+  preloadArt(p);
   if (pk != null) showWho(p, pk);
   requestAnimationFrame(() => setTimeout(() => $('#rec') && $('#rec').classList.add('out'), 80));
 }
