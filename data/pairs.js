@@ -36,7 +36,7 @@ window.PAIRS = [
   { id: 'taeo-banhee', title: '태오반희', tagline: '영영 돌아오지 않을\n어제의 꿈에게', chars: ['유태오', '연반희'], codes: ['LUCA', '루카', 'BURST', '버스트'], color: '#8a6fb0', cover: 'assets/pairs/taeo-banhee/cover.webp', coverPos: '75% 40%', site: 'pairs/taeo-banhee/index.html' },
 
   // ↓ 아직 그림·페이지가 없는 페어예요 (커버는 색으로 자동, 누르면 '준비 중')
-  { id: 'yuwon-jaehyun', title: '유원재현', tagline: '영원한 천국', chars: ['나유원', '신재현'], color: '#b9a3ea' },
+  { id: 'yuwon-jaehyun', title: '유원재현', tagline: '영원한 천국', chars: ['나유원', '신재현'], color: '#b9a3ea', cover: 'assets/pairs/yuwon-jaehyun/cover.webp', coverPos: '65% 50%' },
   { id: 'mari-cross', title: '마리크로스', tagline: 'Mary on a Cross', chars: ['하나', '크로스'], color: '#6e2d5e' },
   { id: 'jaeo-yeonwoo', title: '재오연우', chars: ['성재오', '하연우'], color: '#3fa89c' },
   { id: 'juho-jaehyung', title: '주호재형', chars: ['공주호', '유지형'], color: '#e6894a' },
