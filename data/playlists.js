@@ -48,7 +48,7 @@ window.PLAYLISTS = {
     tracks: [
       { title: "Kiki's Song", artist: 'Mree', url: 'https://youtu.be/hC3Sl6Un9L0', lrcId: 38297251, line: '마치 어느 여름날의 꿈속에서 흩날리던 나뭇잎처럼' },
       { title: '月の丘', artist: '青葉市子', url: 'https://youtu.be/ske5X_BLr1I', lrcId: 37792390, line: '비가 눈물처럼 그 아이의 눈에\n영원을 거스르며 살아온 걸까' },
-      { title: '左右盲', artist: 'ヨルシカ', url: 'https://youtu.be/1IlTeOMCNJU', lrcId: 16310163 },
+      { title: '左右盲', artist: 'ヨルシカ', url: 'https://youtu.be/1IlTeOMCNJU', lrcId: 16310163, line: '하나면 돼 지지 않는 모란 한 송이면 돼' },
       { title: 'flowers', artist: 'In Love With A Ghost (feat. nori)', url: 'https://youtu.be/Ql_dEdMEjl4' },
     ],
   },
