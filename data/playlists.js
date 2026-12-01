@@ -34,9 +34,8 @@ window.PLAYLISTS = {
   'sehyun-yunwoo': {
     tracks: [
       { title: 'LOVE YOU LESS', artist: 'Joji', url: 'https://youtu.be/fuz9LP4tP4g', lrcId: 31960875, line: '내가 덜 사랑하면 넌 날 더 사랑할까?' },
-      { title: 'Stitches', artist: 'Shawn Mendes', url: 'https://youtu.be/PQOdz2O4BfI', lrcId: 3714117 },
       { title: 'over', artist: 'quiet morning', url: 'https://youtu.be/-pNE7nG-nKA', line: '하지만 넌 나의 밤을 채우는 존재야' },
-      { title: '꿈에 카메라를 가져올걸', artist: '꿈에 카메라를 가져올걸', url: 'https://youtu.be/5oekhGIANSs' },
+      { title: 'memai', artist: '4na', url: 'https://youtu.be/d-jrcWwuGuQ', lrcId: 39435730, line: '나를 끌어안고 잠들어 줘, 사랑하는 채로' },
     ],
   },
   'becker-dohwan': {

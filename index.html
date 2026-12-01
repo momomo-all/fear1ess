@@ -702,12 +702,12 @@ body.resizing .lyr, body.resizing .lyr-body { transition: none; }
 <div class="msgn" id="msgN" role="status"><span class="av" id="msgAv"></span><span><span class="hd"><span>메시지</span><span>지금</span></span><b id="msgFrom"></b><p id="msgTx"></p></span></div>
 <div class="banner" id="banner" role="status"><span class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17.5V6.5l10-2.2v11"/><circle cx="6.8" cy="17.5" r="2.4"/><circle cx="16.8" cy="15.3" r="2.4"/></svg></span><span class="tx"><b id="bnT">뺙이</b><span id="bnM"></span></span></div>
 
-<script src="data/pairs.js?v=202612011333"></script>
-<script src="data/playlists.js?v=202612011333"></script>
-<script src="data/memos.js?v=202612011333"></script>
-<script src="data/news.js?v=202612011333"></script>
-<script src="data/lyrics.js?v=202612011333"></script>
-<script src="data/lyrics-ko.js?v=202612011333"></script>
+<script src="data/pairs.js?v=202612011442"></script>
+<script src="data/playlists.js?v=202612011442"></script>
+<script src="data/memos.js?v=202612011442"></script>
+<script src="data/news.js?v=202612011442"></script>
+<script src="data/lyrics.js?v=202612011442"></script>
+<script src="data/lyrics-ko.js?v=202612011442"></script>
 <script>
 const ALL = (window.PAIRS || []);
 const FL = ALL.filter(p => !p.group || p.group === 'fearless');
@@ -773,6 +773,18 @@ const ART = {
     pair: 'assets/pairs/yuwon-jaehyun/playlist.webp',
     solo: { '나유원': 'assets/pairs/yuwon-jaehyun/solo-yuwon.webp', '신재현': 'assets/pairs/yuwon-jaehyun/solo-jaehyun.webp' },
     av: { '나유원': 'assets/pairs/yuwon-jaehyun/yuwon-avatar.webp', '신재현': 'assets/pairs/yuwon-jaehyun/jaehyun-avatar.webp' },
+  },
+  'sehyun-yunwoo': {
+    who: ['한세현', '지윤우', '한세현'],
+    pair: 'assets/pairs/sehyun-yunwoo/playlist.webp',
+    solo: { '한세현': 'assets/pairs/sehyun-yunwoo/solo-sehyun.webp', '지윤우': 'assets/pairs/sehyun-yunwoo/solo-yunwoo.webp' },
+    av: { '한세현': 'assets/pairs/sehyun-yunwoo/sehyun-avatar.webp', '지윤우': 'assets/pairs/sehyun-yunwoo/yunwoo-avatar.webp' },
+  },
+  'uyeon-suho': {
+    who: ['강수호', '천우연'],
+    pair: 'assets/pairs/uyeon-suho/playlist.webp',
+    solo: { '천우연': 'assets/pairs/uyeon-suho/solo-uyeon.webp', '강수호': 'assets/pairs/uyeon-suho/solo-suho.webp' },
+    av: { '천우연': 'assets/pairs/uyeon-suho/uyeon-avatar.webp', '강수호': 'assets/pairs/uyeon-suho/suho-avatar.webp' },
   },
 };
 const whoOf = (p, k) => { const a = ART[p.id]; if (!a || k == null) return null; const w = a.who[k]; return w && w !== 'pair' ? w : 'pair'; };
