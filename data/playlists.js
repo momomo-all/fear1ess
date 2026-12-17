@@ -118,6 +118,7 @@ window.PLAYLISTS = {
       { title: '絶縁', artist: 'Trooper Salute', url: 'https://youtu.be/uFbiNCSR5V4', line: '숨이 끊어지자 피복을 몸에 걸치고\n은빛 꿈을 꾸었어 절연이야' },
       { title: '魚の街、果ての夢', artist: '夢水ないた', url: 'https://youtu.be/A8W7pJV9NrE' },
       { title: 'call on me', artist: 'Josef Salvat', url: 'https://youtu.be/VXMiWzZNv_Y', lrcId: 6114660, line: '그래 길을 잃었어 그러니까 네가 내게 와줘' },
+      { title: 'チェイス', artist: 'ひとひら', url: 'https://youtu.be/BFr_DBf5mmc' },
     ],
   },
   'taeo-banhee': {
